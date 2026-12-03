@@ -1,6 +1,7 @@
-|   Modifier| Same Class  Same Package | Subclass (Other Package) | Other Package |
-|---------------------------------------------------------------------------------|
-| `private`   | Yes    |       No       |         No              |       No      |
-| `default`   | Yes    |       Yes      |         No              |       No      |
-| `protected` | Yes    |       Yes      |        Yes              |       No      |
-| `public`    | Yes    |       Yes      |        Yes              |      Yes      |
+|   Modifier   |  Same Class | Same Package | Subclass (Other Package) | Other Package |
+|------------------          ----------------------------------------------------------|
+| `private`    -   | Yes    |       No       |         No              |       No      |
+| `default`    #   | Yes    |       Yes      |         No              |       No      |
+| `protected`  +   | Yes    |       Yes      |        Yes              |       No      |
+| `public`     ~   | Yes    |       Yes      |        Yes              |      Yes      |
+
