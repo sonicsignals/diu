@@ -30,3 +30,6 @@ public class Main {
         System.out.println(list);
     }
 }
+
+
+https://chatgpt.com/share/6b1145ce-93d0-83ee-8406-acbaf1e27660?ogimg=plain
