@@ -1,151 +1,32 @@
-import java.util.*;
 
-class MyArrayList extends ArrayList<String> {
-    public void removeRangeDemo(int from, int to) {
-        super.removeRange(from, to);
-    }
-}
+import java.util.ArrayList;
 
-public class ArrayListMethodsDemo {
-
+public class Main {
     public static void main(String[] args) {
 
         ArrayList<String> list = new ArrayList<>();
 
-        // 1. add(Object o)
-        list.add("Imran");
-        list.add("Rahim");
-        list.add("Karim");
-        list.add("Hasan");
-        list.add("Imran");
-        System.out.println("1. add(): " + list);
+        list.add("Java");
+        list.add("Python");
+        list.add("C");
 
-        // 2. add(int index, Object element)
-        list.add(1, "Atik");
-        System.out.println("2. add(index): " + list);
+        list.add(1, "HTML");
 
-        // 3. addAll(Collection c)
-        ArrayList<String> extra = new ArrayList<>();
-        extra.add("Sakib");
-        extra.add("Rakib");
+        list.set(2, "CSS");
 
-        list.addAll(extra);
-        System.out.println("3. addAll(): " + list);
+        list.remove("C");
 
-        // 4. addAll(int index, Collection c)
-        ArrayList<String> more = new ArrayList<>();
-        more.add("Nabil");
-        more.add("Fahim");
+        System.out.println(list.contains("Java"));
 
-        list.addAll(2, more);
-        System.out.println("4. addAll(index): " + list);
+        System.out.println(list.get(0));
 
-        // 5. clear()
-        ArrayList<String> temp = new ArrayList<>(list);
-        temp.clear();
-        System.out.println("5. clear(): " + temp);
+        System.out.println(list.size());
 
-        // 6. clone()
-        ArrayList<String> copy = (ArrayList<String>) list.clone();
-        System.out.println("6. clone(): " + copy);
+        ArrayList<String> newList = new ArrayList<>();
+        newList.add("Database");
 
-        // 7. contains(Object o)
-        System.out.println("7. contains(): " + list.contains("Imran"));
+        list.addAll(newList);
 
-        // 8. ensureCapacity(int minCapacity)
-        list.ensureCapacity(20);
-        System.out.println("8. ensureCapacity(): Capacity ensured");
-
-        // 9. forEach(Consumer action)
-        System.out.println("9. forEach():");
-        list.forEach(name -> System.out.println(name));
-
-        // 10. get(int index)
-        System.out.println("10. get(): " + list.get(0));
-
-        // 11. indexOf(Object o)
-        System.out.println("11. indexOf(): " + list.indexOf("Imran"));
-
-        // 12. isEmpty()
-        System.out.println("12. isEmpty(): " + list.isEmpty());
-
-        // 13. lastIndexOf(Object o)
-        System.out.println("13. lastIndexOf(): " + list.lastIndexOf("Imran"));
-
-        // 14. listIterator()
-        System.out.println("14. listIterator():");
-        ListIterator<String> iterator = list.listIterator();
-
-        while (iterator.hasNext()) {
-            System.out.println(iterator.next());
-        }
-
-        // 15. listIterator(int index)
-        System.out.println("15. listIterator(index):");
-        ListIterator<String> iterator2 = list.listIterator(2);
-
-        while (iterator2.hasNext()) {
-            System.out.println(iterator2.next());
-        }
-
-        // 16. remove(int index)
-        ArrayList<String> a = new ArrayList<>(list);
-        a.remove(0);
-        System.out.println("16. remove(index): " + a);
-
-        // 17. remove(Object o)
-        a.remove("Imran");
-        System.out.println("17. remove(object): " + a);
-
-        // 18. removeAll(Collection c)
-        ArrayList<String> b = new ArrayList<>(list);
-        b.removeAll(extra);
-        System.out.println("18. removeAll(): " + b);
-
-        // 19. removeIf(Predicate filter)
-        ArrayList<String> c = new ArrayList<>(list);
-        c.removeIf(name -> name.startsWith("R"));
-        System.out.println("19. removeIf(): " + c);
-
-        // 20. removeRange(int fromIndex, int toIndex)
-        MyArrayList d = new MyArrayList();
-        d.addAll(list);
-        d.removeRangeDemo(1, 3);
-        System.out.println("20. removeRange(): " + d);
-
-        // 21. retainAll(Collection c)
-        ArrayList<String> e = new ArrayList<>(list);
-        e.retainAll(extra);
-        System.out.println("21. retainAll(): " + e);
-
-        // 22. set(int index, E element)
-        ArrayList<String> f = new ArrayList<>(list);
-        f.set(0, "Updated");
-        System.out.println("22. set(): " + f);
-
-        // 23. size()
-        System.out.println("23. size(): " + list.size());
-
-        // 24. spliterator()
-        System.out.println("24. spliterator():");
-        Spliterator<String> sp = list.spliterator();
-        sp.forEachRemaining(System.out::println);
-
-        // 25. subList(int fromIndex, int toIndex)
-        System.out.println("25. subList(): " + list.subList(1, 4));
-
-        // 26. toArray()
-        Object[] arr = list.toArray();
-        System.out.println("26. toArray(): " + Arrays.toString(arr));
-
-        // 27. toArray(T[] a)
-        String[] arr2 = list.toArray(new String[0]);
-        System.out.println("27. toArray(T[]): " + Arrays.toString(arr2));
-
-        // 28. trimToSize()
-        list.trimToSize();
-        System.out.println("28. trimToSize(): Capacity trimmed");
-
-        System.out.println("\nAll ArrayList methods executed successfully!");
+        System.out.println(list);
     }
 }
