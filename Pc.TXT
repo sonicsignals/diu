@@ -32,4 +32,32 @@ public class Main {
 }
 
 
+
+import java.util.ArrayList;
+
+public class Main {
+    public static void main(String[] args) {
+
+        ArrayList<String> list = new ArrayList<>();
+
+        list.add("Java");
+        list.add("Python");
+        list.add("C");
+        list.add("HTML");
+        list.add("CSS");
+
+        if (list.contains("Python")) {
+            list.remove("Python");
+            System.out.println("Python Removed");
+        }
+        else {
+            System.out.println("Not Found");
+        }
+
+        System.out.println(list);
+    }
+}
+
+
+
 https://chatgpt.com/share/6b1145ce-93d0-83ee-8406-acbaf1e27660?ogimg=plain
